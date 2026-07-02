@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: "Yu Gothic", "Hiragino Sans", sans-serif;
+    background:#eee;
+}
+
+/* 画像が切れないように修正 */
+.hero{
+    width:100%;
+    min-height:100vh;
+}
+
+.hero img{
+    width:100%;
+    height:auto;
+}
+
+.message{
+    position:absolute;
+    top:70px;
+    left:40px;
+
+    background:rgba(255,255,255,0.6);
+    padding:18px 25px;
+
+    color:#d81b60;
+    font-size:2rem;
+    font-weight:bold;
+    line-height:1.5;
+
+    backdrop-filter: blur(3px);
+}
+
+.credit{
+    position:absolute;
+    right:20px;
+    bottom:15px;
+
+    color:white;
+    font-size:1rem;
+    text-shadow:1px 1px 3px rgba(0,0,0,.5);
+}
+
+@media(max-width:768px){
+
+.message{
+    top:30px;
+    left:20px;
+    font-size:1.3rem;
+    padding:12px 18px;
+}
+
+.credit{
+    font-size:0.8rem;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<div class="hero">
+
+    <img src="bg0.png" alt="花畑">
+
+    <div class="message">
+        ぽかぽか陽気の穏やかな朝<br>
+        花畑では、蝶々がのんびり飛んでいます
+    </div>
+
+</div>
+
+</body>
+</html>
